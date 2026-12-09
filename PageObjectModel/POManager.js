@@ -2,7 +2,6 @@ import { LoginPage } from '../PageObjectModel/LoginPage'
 import { HomePage } from '../PageObjectModel/Homepage'
 import { Menwear } from '../PageObjectModel/Menwear'
 
-
 class POManager
 {
     constructor(page)
@@ -29,5 +28,4 @@ class POManager
         return this.menwear;
     }
 }
-
 module.exports = {POManager}
