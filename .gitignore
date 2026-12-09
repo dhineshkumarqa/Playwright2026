@@ -1,0 +1,25 @@
+
+# Dependencies
+node_modules/
+
+# Playwright generated files
+test-results/
+playwright-report/
+playwright/.cache/
+
+# Allure generated reports and results
+allure-report/
+allure-results/
+
+# Downloaded files
+downloads/
+
+# Sensitive authentication state
+state.json
+.env
+.env.*
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
